@@ -1,0 +1,2 @@
+<?php include 'config.php'; $id=$_GET['id']; $d=mysqli_fetch_assoc(mysqli_query($conn,"SELECT * FROM produk WHERE id=$id")); ?>
+<!DOCTYPE html><html><body><h2><?= $d['nama'] ?></h2><p><?= $d['deskripsi'] ?></p></body></html>
